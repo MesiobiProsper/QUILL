@@ -1,0 +1,317 @@
+/* =========================
+   QUILL — Global Styles
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #111827;
+  --secondary: #2563eb;
+  --light: #f8fafc;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --white: #ffffff;
+  --border: #e5e7eb;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================
+   Navbar
+========================= */
+
+header {
+  border-bottom: 1px solid var(--border);
+  background: var(--white);
+}
+
+nav {
+  width: min(1120px, 92%);
+  margin: auto;
+  min-height: 72px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--secondary);
+}
+
+/* =========================
+   Hero
+========================= */
+
+.hero {
+  padding: 100px 0 110px;
+  background: var(--light);
+}
+
+.hero-content {
+  width: min(900px, 92%);
+  margin: auto;
+  text-align: center;
+}
+
+.eyebrow {
+  margin-bottom: 14px;
+  color: var(--secondary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.hero h1 {
+  max-width: 780px;
+  margin: auto;
+
+  font-size: clamp(2.7rem, 7vw, 5.2rem);
+  line-height: 1.05;
+  letter-spacing: -0.055em;
+}
+
+.hero p:not(.eyebrow) {
+  max-width: 650px;
+  margin: 24px auto 0;
+
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.hero-actions {
+  margin-top: 34px;
+
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.hero-actions a,
+.cta a {
+  display: inline-block;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.hero-actions a:first-child,
+.cta a {
+  background: var(--secondary);
+  color: var(--white);
+}
+
+.hero-actions a:first-child:hover,
+.cta a:hover {
+  opacity: 0.9;
+}
+
+.hero-actions a:last-child {
+  border: 1px solid var(--border);
+  background: var(--white);
+}
+
+.hero-actions a:last-child:hover {
+  border-color: var(--secondary);
+  color: var(--secondary);
+}
+
+/* =========================
+   Services
+========================= */
+
+.services-preview,
+.how-it-works {
+  width: min(1120px, 92%);
+  margin: auto;
+  padding: 90px 0;
+}
+
+.services-preview h2,
+.how-it-works h2,
+.cta h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.service-grid {
+  margin-top: 35px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.service-grid a {
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--white);
+
+  font-size: 1.05rem;
+  font-weight: 600;
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.service-grid a:hover {
+  transform: translateY(-3px);
+  border-color: var(--secondary);
+}
+
+/* =========================
+   How It Works
+========================= */
+
+.how-it-works {
+  border-top: 1px solid var(--border);
+}
+
+.steps {
+  margin-top: 35px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.steps div {
+  padding: 25px 0;
+}
+
+.steps span {
+  color: var(--secondary);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.steps h3 {
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+.steps p {
+  color: var(--muted);
+}
+
+/* =========================
+   CTA
+========================= */
+
+.cta {
+  padding: 85px 20px;
+  text-align: center;
+  background: var(--primary);
+  color: var(--white);
+}
+
+.cta p {
+  margin: 15px auto 26px;
+  color: #d1d5db;
+}
+
+.cta a {
+  background: var(--white);
+  color: var(--primary);
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+  padding: 25px 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 768px) {
+  nav {
+    min-height: 64px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
+  .nav-links a {
+    font-size: 0.85rem;
+  }
+
+  .hero {
+    padding: 80px 0 90px;
+  }
+
+  .service-grid,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  nav {
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 0;
+  }
+
+  .hero h1 {
+    font-size: 2.6rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions a {
+    width: 100%;
+    text-align: center;
+  }
+}
