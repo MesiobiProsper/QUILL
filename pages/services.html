@@ -8,16 +8,20 @@
 
     <link rel="stylesheet" href="../css/style.css" />
   </head>
+
   <body>
     <header>
       <nav>
-        <a href="../index.html" class="logo">QUILL</a>
+        <a href="../index.html" class="logo"> QUILL </a>
 
         <div class="nav-links">
-          <a href="../index.html">Home</a>
-          <a href="services.html">Services</a>
-          <a href="providers.html">Providers</a>
-          <a href="login.html">Login</a>
+          <a href="../index.html"> Home </a>
+
+          <a href="services.html"> Services </a>
+
+          <a href="providers.html"> Providers </a>
+
+          <a href="login.html"> Login </a>
         </div>
       </nav>
     </header>
@@ -40,53 +44,96 @@
         <div class="services-header">
           <div>
             <p class="eyebrow">POPULAR CATEGORIES</p>
+
             <h2>Browse services</h2>
           </div>
 
           <input
             type="search"
+            id="service-search"
             class="service-search"
             placeholder="Search for a service..."
+            autocomplete="off"
           />
         </div>
 
-        <div class="service-list">
-          <a href="providers.html" class="service-card">
+        <div class="service-list" id="service-list">
+          <a
+            href="providers.html?service=plumbing"
+            class="service-card"
+            data-service="plumbing"
+          >
             <div class="service-icon">PL</div>
+
             <h3>Plumbing</h3>
+
             <p>Find plumbers for repairs, installations and maintenance.</p>
           </a>
 
-          <a href="providers.html" class="service-card">
+          <a
+            href="providers.html?service=electrical"
+            class="service-card"
+            data-service="electrical"
+          >
             <div class="service-icon">EL</div>
+
             <h3>Electrical</h3>
+
             <p>Connect with electricians for home and business services.</p>
           </a>
 
-          <a href="providers.html" class="service-card">
+          <a
+            href="providers.html?service=cleaning"
+            class="service-card"
+            data-service="cleaning"
+          >
             <div class="service-icon">CL</div>
+
             <h3>Cleaning</h3>
+
             <p>Find reliable professionals for cleaning services.</p>
           </a>
 
-          <a href="providers.html" class="service-card">
+          <a
+            href="providers.html?service=barbing"
+            class="service-card"
+            data-service="barbing"
+          >
             <div class="service-icon">BR</div>
+
             <h3>Barbing</h3>
+
             <p>Discover barbers offering convenient grooming services.</p>
           </a>
 
-          <a href="providers.html" class="service-card">
+          <a
+            href="providers.html?service=mechanic"
+            class="service-card"
+            data-service="mechanic"
+          >
             <div class="service-icon">MC</div>
+
             <h3>Mechanic</h3>
+
             <p>Find mechanics for vehicle repairs and maintenance.</p>
           </a>
 
-          <a href="providers.html" class="service-card">
+          <a
+            href="providers.html?service=photography"
+            class="service-card"
+            data-service="photography"
+          >
             <div class="service-icon">PH</div>
+
             <h3>Photography</h3>
+
             <p>Hire photographers for events, portraits and more.</p>
           </a>
         </div>
+
+        <p id="service-empty" class="service-empty-state" hidden>
+          No services found.
+        </p>
       </section>
 
       <section class="cta">
@@ -94,7 +141,7 @@
 
         <p>Browse local providers and find someone who can help.</p>
 
-        <a href="providers.html">Find Providers</a>
+        <a href="providers.html"> Find Providers </a>
       </section>
     </main>
 

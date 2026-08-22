@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Dashboard — QUILL</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body class="dashboard-page">
+    <!-- =========================
+         DASHBOARD SIDEBAR
+    ========================== -->
+
+    <aside class="dashboard-sidebar">
+      <div class="dashboard-brand">
+        <a href="../index.html" class="dashboard-logo"> QUILL </a>
+      </div>
+
+      <div class="sidebar-section">
+        <p class="sidebar-label">MAIN</p>
+
+        <nav class="dashboard-nav">
+          <a href="dashboard.html" class="dashboard-nav-link active">
+            <span class="nav-icon">⌂</span>
+            <span>Overview</span>
+          </a>
+
+          <a href="#requests" class="dashboard-nav-link">
+            <span class="nav-icon">▣</span>
+            <span>My Requests</span>
+          </a>
+
+          <a href="#saved" class="dashboard-nav-link">
+            <span class="nav-icon">♡</span>
+            <span>Saved Providers</span>
+          </a>
+
+          <a href="#activity" class="dashboard-nav-link">
+            <span class="nav-icon">◷</span>
+            <span>Activity</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-section">
+        <p class="sidebar-label">ACCOUNT</p>
+
+        <nav class="dashboard-nav">
+          <a href="#profile" class="dashboard-nav-link">
+            <span class="nav-icon">◎</span>
+            <span>My Profile</span>
+          </a>
+
+          <a href="#settings" class="dashboard-nav-link">
+            <span class="nav-icon">⚙</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bottom">
+        <a href="../index.html" class="dashboard-logout">
+          <span class="nav-icon">↪</span>
+          <span>Log out</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- =========================
+         DASHBOARD MAIN
+    ========================== -->
+
+    <main class="dashboard-main">
+      <!-- Topbar -->
+
+      <header class="dashboard-topbar">
+        <div class="dashboard-mobile-brand">
+          <a href="../index.html" class="dashboard-logo"> QUILL </a>
+        </div>
+
+        <div class="dashboard-topbar-right">
+          <button
+            type="button"
+            class="dashboard-icon-button"
+            aria-label="Notifications"
+          >
+            ♧
+          </button>
+
+          <div class="dashboard-user">
+            <div class="dashboard-user-avatar">MP</div>
+
+            <div class="dashboard-user-details">
+              <strong> Mesiobi Prosper </strong>
+
+              <span> Customer </span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- =========================
+             DASHBOARD CONTENT
+        ========================== -->
+
+      <section class="dashboard-content">
+        <!-- Welcome -->
+
+        <div class="dashboard-welcome">
+          <div>
+            <p class="dashboard-overline">OVERVIEW</p>
+
+            <h1>Good morning, Mesiobi.</h1>
+
+            <p>Here's what's happening with your QUILL account.</p>
+          </div>
+
+          <a href="services.html" class="dashboard-primary-button">
+            Find a Service
+          </a>
+        </div>
+
+        <!-- Quick Stats -->
+
+        <div class="dashboard-stats">
+          <div class="dashboard-stat-card">
+            <div class="stat-card-top">
+              <span class="stat-icon"> ▣ </span>
+
+              <span class="stat-label"> REQUESTS </span>
+            </div>
+
+            <strong class="stat-number"> 3 </strong>
+
+            <span class="stat-description"> Total service requests </span>
+          </div>
+
+          <div class="dashboard-stat-card">
+            <div class="stat-card-top">
+              <span class="stat-icon"> ✓ </span>
+
+              <span class="stat-label"> COMPLETED </span>
+            </div>
+
+            <strong class="stat-number"> 8 </strong>
+
+            <span class="stat-description"> Services completed </span>
+          </div>
+
+          <div class="dashboard-stat-card">
+            <div class="stat-card-top">
+              <span class="stat-icon"> ♡ </span>
+
+              <span class="stat-label"> SAVED </span>
+            </div>
+
+            <strong class="stat-number"> 6 </strong>
+
+            <span class="stat-description"> Saved providers </span>
+          </div>
+
+          <div class="dashboard-stat-card">
+            <div class="stat-card-top">
+              <span class="stat-icon"> ★ </span>
+
+              <span class="stat-label"> REVIEWS </span>
+            </div>
+
+            <strong class="stat-number"> 5 </strong>
+
+            <span class="stat-description"> Reviews submitted </span>
+          </div>
+        </div>
+
+        <!-- Main Dashboard Grid -->
+
+        <div class="dashboard-main-grid">
+          <!-- Recent Requests -->
+
+          <section class="dashboard-panel" id="requests">
+            <div class="panel-header">
+              <div>
+                <p class="dashboard-overline">REQUESTS</p>
+
+                <h2>Recent service requests</h2>
+              </div>
+
+              <a href="#"> View all </a>
+            </div>
+
+            <div class="request-list">
+              <article class="request-item">
+                <div class="request-provider-avatar">AO</div>
+
+                <div class="request-details">
+                  <strong> Plumbing Service </strong>
+
+                  <span> Alex Okafor · Lagos </span>
+                </div>
+
+                <div class="request-status active-status">Pending</div>
+              </article>
+
+              <article class="request-item">
+                <div class="request-provider-avatar">FN</div>
+
+                <div class="request-details">
+                  <strong> Haircut & Grooming </strong>
+
+                  <span> Faith Nwosu · Enugu </span>
+                </div>
+
+                <div class="request-status completed-status">Completed</div>
+              </article>
+
+              <article class="request-item">
+                <div class="request-provider-avatar">DB</div>
+
+                <div class="request-details">
+                  <strong> Electrical Repair </strong>
+
+                  <span> Daniel Bello · Port Harcourt </span>
+                </div>
+
+                <div class="request-status cancelled-status">Cancelled</div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Saved Providers -->
+
+          <section class="dashboard-panel" id="saved">
+            <div class="panel-header">
+              <div>
+                <p class="dashboard-overline">SAVED</p>
+
+                <h2>Saved providers</h2>
+              </div>
+
+              <a href="#"> View all </a>
+            </div>
+
+            <div class="saved-provider-list">
+              <article class="saved-provider">
+                <div class="saved-provider-avatar">AO</div>
+
+                <div class="saved-provider-info">
+                  <strong> Alex Okafor </strong>
+
+                  <span> Professional Plumber </span>
+                </div>
+
+                <span class="saved-rating"> ★ 4.9 </span>
+              </article>
+
+              <article class="saved-provider">
+                <div class="saved-provider-avatar">SO</div>
+
+                <div class="saved-provider-info">
+                  <strong> Sandra Obi </strong>
+
+                  <span> Photographer </span>
+                </div>
+
+                <span class="saved-rating"> ★ 4.9 </span>
+              </article>
+
+              <article class="saved-provider">
+                <div class="saved-provider-avatar">EK</div>
+
+                <div class="saved-provider-info">
+                  <strong> Emeka Kalu </strong>
+
+                  <span> Auto Mechanic </span>
+                </div>
+
+                <span class="saved-rating"> ★ 4.8 </span>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <!-- Activity + Profile -->
+
+        <div class="dashboard-secondary-grid">
+          <!-- Activity -->
+
+          <section class="dashboard-panel" id="activity">
+            <div class="panel-header">
+              <div>
+                <p class="dashboard-overline">ACTIVITY</p>
+
+                <h2>Recent activity</h2>
+              </div>
+            </div>
+
+            <div class="activity-timeline">
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+
+                <div>
+                  <strong> Viewed Alex Okafor's profile </strong>
+
+                  <span> Today · 9:12 AM </span>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+
+                <div>
+                  <strong> Saved Sandra Obi </strong>
+
+                  <span> Yesterday · 4:30 PM </span>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+
+                <div>
+                  <strong> Completed a cleaning request </strong>
+
+                  <span> Aug 19 · 11:45 AM </span>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+
+                <div>
+                  <strong> Joined QUILL </strong>
+
+                  <span> Aug 15 · 10:20 AM </span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Profile -->
+
+          <section class="dashboard-panel profile-dashboard-panel" id="profile">
+            <div class="panel-header">
+              <div>
+                <p class="dashboard-overline">PROFILE</p>
+
+                <h2>Your profile</h2>
+              </div>
+            </div>
+
+            <div class="dashboard-profile-card">
+              <div class="profile-dashboard-avatar">MP</div>
+
+              <div>
+                <h3>Mesiobi Prosper</h3>
+
+                <p>mesiobiprosper@gmail.com</p>
+
+                <span> Customer account </span>
+              </div>
+            </div>
+
+            <a href="#settings" class="dashboard-secondary-button">
+              Manage Profile
+            </a>
+          </section>
+        </div>
+
+        <!-- Find a service CTA -->
+
+        <section class="dashboard-cta">
+          <div>
+            <p class="dashboard-overline">NEED HELP?</p>
+
+            <h2>Looking for a professional?</h2>
+
+            <p>Explore services and find someone who can help.</p>
+          </div>
+
+          <a href="services.html" class="dashboard-light-button">
+            Explore Services
+          </a>
+        </section>
+      </section>
+    </main>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>
