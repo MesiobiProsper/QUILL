@@ -1,1 +1,132 @@
-test-file.txt
+# ==========================================
+# QUILL - Full Stack Git Ignore
+# ==========================================
+
+# ------------------------------------------
+# Node / React / Vite
+# ------------------------------------------
+
+node_modules/
+frontend/node_modules/
+
+dist/
+frontend/dist/
+
+.vite/
+frontend/.vite/
+
+
+# ------------------------------------------
+# Environment / Secrets
+# ------------------------------------------
+
+.env
+.env.*
+!.env.example
+
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+backend/.env
+backend/.env.*
+
+
+# ------------------------------------------
+# PHP / Application Secrets
+# ------------------------------------------
+
+config.php
+config.local.php
+backend/config/config.local.php
+
+
+# ------------------------------------------
+# Uploads / User Data
+# ------------------------------------------
+
+uploads/
+backend/uploads/
+
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+
+# Keep placeholder files if needed
+!backend/uploads/.gitkeep
+
+
+# ------------------------------------------
+# Logs
+# ------------------------------------------
+
+*.log
+logs/
+
+
+# ------------------------------------------
+# OS Files
+# ------------------------------------------
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ------------------------------------------
+# VS Code
+# ------------------------------------------
+
+.vscode/
+
+# Keep shared workspace settings only if needed
+!.vscode/extensions.json
+!.vscode/settings.json
+
+
+# ------------------------------------------
+# Other IDEs
+# ------------------------------------------
+
+.idea/
+*.iml
+
+
+# ------------------------------------------
+# Temporary Files
+# ------------------------------------------
+
+*.tmp
+*.temp
+*.swp
+*.swo
+
+
+# ------------------------------------------
+# Database Dumps / Local Databases
+# ------------------------------------------
+
+*.sqlite
+*.sqlite3
+
+# Do not accidentally commit local database dumps
+*.sql.gz
+*.dump
+
+
+# ------------------------------------------
+# Test / Coverage Output
+# ------------------------------------------
+
+coverage/
+.nyc_output/
+
+
+# ------------------------------------------
+# Build / Cache
+# ------------------------------------------
+
+.cache/
+.parcel-cache/
